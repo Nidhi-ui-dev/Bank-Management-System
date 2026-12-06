@@ -1,0 +1,8 @@
+{
+    "name": "Nidhi",
+    "balance": 30000,
+    "transactions": [
+        "Deposited: ₹40000",
+        "Withdrawn: ₹70000"
+    ]
+}
